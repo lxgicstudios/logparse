@@ -1,0 +1,35 @@
+{
+  "name": "@lxgicstudios/logparse",
+  "version": "1.0.0",
+  "description": "Log parser CLI. Parse Apache, Nginx, JSON logs. Filter, aggregate, analyze patterns. DevOps log analysis tool.",
+  "main": "src/index.js",
+  "bin": {
+    "logparse": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "logs",
+    "parser",
+    "nginx",
+    "apache",
+    "analysis",
+    "devops",
+    "cli",
+    "monitoring"
+  ],
+  "author": "LXGIC Studios <lxgicstudios@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxgicstudios/logparse.git"
+  },
+  "homepage": "https://github.com/lxgicstudios/logparse#readme",
+  "bugs": {
+    "url": "https://github.com/lxgicstudios/logparse/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
